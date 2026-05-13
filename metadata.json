@@ -1,0 +1,14 @@
+{
+  "name": "CineMax Ultra",
+  "description": "A premium, feature-rich movie streaming platform with AI recommendations, 4K video player, and real-time synchronization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Recommendations",
+    "4K Video Streaming",
+    "Multi-Language Support",
+    "Admin Dashboard"
+  ]
+}

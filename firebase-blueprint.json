@@ -1,0 +1,64 @@
+{
+  "entities": {
+    "Movie": {
+      "title": "Movie",
+      "description": "Represents a movie, series, or anime content.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "thumbnail": { "type": "string" },
+        "videoUrl": { "type": "string" },
+        "type": { "type": "string", "enum": ["movie", "series", "anime", "cartoon"] },
+        "genre": { "type": "array", "items": { "type": "string" } },
+        "year": { "type": "integer" },
+        "rating": { "type": "number" },
+        "country": { "type": "string" },
+        "language": { "type": "string" },
+        "duration": { "type": "string" },
+        "cast": { "type": "array", "items": { "type": "string" } },
+        "director": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "videoUrl", "type"]
+    },
+    "User": {
+      "title": "User",
+      "description": "User profile and activity.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "watchlist": { "type": "array", "items": { "type": "string" } },
+        "history": { "type": "array", "items": { "type": "object" } },
+        "isAdmin": { "type": "boolean" }
+      }
+    },
+    "LiveTV": {
+      "title": "LiveTV",
+      "description": "Live TV channel information.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "logo": { "type": "string" },
+        "streamUrl": { "type": "string" },
+        "category": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "movies": {
+      "schema": "Movie",
+      "description": "Collection of all video content."
+    },
+    "users": {
+      "schema": "User",
+      "description": "User profiles and data."
+    },
+    "channels": {
+      "schema": "LiveTV",
+      "description": "Live TV channels."
+    }
+  }
+}
